@@ -38,6 +38,10 @@ Testing ::: Web browser | Cordova app | Other under testing...
 
 ░░░ **Installation**
 
+call by rawcdn
+`https://rawcdn.githack.com/ShapeGroup/rora-js/87a497f5ce49a95f2f0afc806e3fd4b23036062b/rora.min.js`
+
+
 ░░░ **Script starter...**
 
 ░░░ **syntax and logic**
@@ -49,6 +53,8 @@ Testing ::: Web browser | Cordova app | Other under testing...
 ░░░ loop() | **loop storized target**
 
 ░░░ on() | **events and action selector**
+
+[on click action](https://jsfiddle.net/ShapeGroup/dt4r5afv/)
 
 ░░░ actor() | **call actor funciton**
 
