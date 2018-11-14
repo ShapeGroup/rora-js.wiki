@@ -15,13 +15,12 @@ Rora js is a set of shortcuts and javascript methods (wheels/gears = rora) wrapp
 This library was born with the intent to speed up the writing of the code. However, she is still a pure javascript daughter and, in fact, works with her objects leaving you free to return to the native version of the code whenever you can (or want).
 Yes, objects! Rora doesn't have "this" because it works one or more specific objects (you'll see how it works later).
 
-
-## ░░░ Where are you?
-for conclude this little intro you are into the "reference", or a page where you can find all the entries in the user manual of this framework.
-
 ## ░░░ Rora is mvc?
 
 Rora js is therefore a valid "alternative" (in every sense) to the classic you've always seen and used but it isn't a mvc engine. It is a rapid library to perform rapid changes on frontend side and dom in every situation.
+
+## ░░░ Where are you?
+for conclude this little intro you are into the "reference", or a page where you can find all the entries in the user manual of this framework.
 
 &nbsp;
 
