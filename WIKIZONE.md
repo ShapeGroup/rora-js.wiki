@@ -2,7 +2,11 @@
 
 ![](https://i.imgur.com/gqYRsSs.jpg)
 
+&nbsp;
+
 # Welcome to the rora-js wiki!
+
+&nbsp;
 
 ## ░░░ What is rora js?
 
@@ -19,20 +23,27 @@ for conclude this little intro you are into the "reference", or a page where you
 
 Rora js is therefore a valid "alternative" (in every sense) to the classic you've always seen and used but it isn't a mvc engine. It is a rapid library to perform rapid changes on frontend side and dom in every situation.
 
+&nbsp;
 
-::: Testing
-::: Web browser | Cordova app | Other under testing...
-
----
-
-### Object, array & node...
-
+&nbsp;
 
 ---
 
-## Api / User manual
+Testing ::: Web browser | Cordova app | Other under testing...
 
-░░░ **how start a script**
+---
+
+&nbsp;
+
+# Api / User manual
+
+░░░ **Installation**
+
+░░░ **Script starter...**
+
+░░░ **syntax and logic**
+
+░░░ **Methods**
 
 ░░░ find() | **find and storize target**
 
@@ -46,4 +57,4 @@ Rora js is therefore a valid "alternative" (in every sense) to the classic you'v
 
 ░░░ mods() | **dom modificator**
 
-░░░ actor() | **ajax, the talk method**
+░░░ talk() | **ajax, the talk method**
