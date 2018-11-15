@@ -316,3 +316,55 @@ If _include_  work in auto on specific div before load contents, injection is fu
 &nbsp;
 
 ░░░ talk() | **ajax, the talk method**
+
+the "talk" method handles calls in ajax.
+It is surely destined to evolve however, in this version, we have this simple syntax to manage it:
+
+```
+doc.talk(
+    "type-post",    //or get
+    "mode-server",  //or unlinear
+    "output-text",  //or xml
+    "url",          //the url for talk
+    (answer) =>{ 
+        .....
+    }
+);
+```
+
+in the first parameters we manage the call ajax.
+to be precise, we manage if:
+- the method is post or get,
+- if the mode is asynchronous or linear,
+- if we require an xml or text answer
+- with which page we are talking about
+
+finally we have his "answer".
+
+this answer can currently be managed in this way:
+
+```
+doc.talk(
+    "type-post", 
+    "mode-server",
+    "output-text",
+    "url",
+
+    (answer) =>{ 
+        if (answer.start) {
+             //request is started!
+             .... 
+        }
+        if (answer.data) {
+             //data answer writed
+             doc.find("#idtest").mods("write", answer.data);
+        }
+        if (answer.success) {
+             //alert("request is ended!");
+             ....
+        }
+    }
+);
+```
+
+for now this is everything.
