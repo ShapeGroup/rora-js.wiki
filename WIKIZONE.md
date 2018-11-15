@@ -267,7 +267,7 @@ doc.on(link , "click" , (node,collection) =>{
 > [✱](https://github.com/) "scroll" : on scroll event<br />
 > _return : node, collection, clicker, ViewportDistance.top&nbsp;left&nbsp;right&nbsp;bottom,&nbsp; ElementDistance.top&nbsp;left&nbsp;right&nbsp;bottom_<br />
 
-> [✱](https://github.com/) "swipe" : swipe action on target<br />
+> [✱](https://jsfiddle.net/ShapeGroup/okehduyL/) "swipe" : swipe action on target<br />
 > _return : node, collection, clicker, swipedirection_<br />
 
 > [✱](https://github.com/) "drag" : on drag for any direction <br />
