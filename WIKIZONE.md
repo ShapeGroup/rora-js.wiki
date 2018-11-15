@@ -232,7 +232,7 @@ doc.on(link , "click" , (node,collection) =>{
 > _return : node, collection, clicker, drag.direction.left&nbsp;right&nbsp;top&nbsp;bottom_<br />
 
 
-░░░ actor() | **call actor funciton**
+░░░ actor() | **call actor function**
 
 actor is a simple method for making a call. In practice it invokes an external function by its name to which you can pass the values you want. It have a very simple sintax:
 
@@ -248,7 +248,35 @@ function MyActorTest(){
 
 ░░░ include() | **include / injection via js**
 
+include and inject are two techniques to bypass php and to templetize (also via action) html elements.
+
+Although it is highly discouraged to use ajax techniques to include content on a website, it is also true that, on apps, it is the exact opposite.
+
+Both include and inject have two types of syntax ... the normal one and the automated one (automa).
+
+&nbsp;
+
+via custom script syntax:
+
+```
+var myIncludeTarget = doc.find("#incudehere");
+doc.include(myIncludeTarget , "myincludefilename.html");
+```
+
+or via automa syntax:
+```
+<div data-include="myincludefilename.html"></div>
+```
+
+If _include_  work in auto on specific div before load contents, injection is full automation technique to include html file when a specific event is called (for exemple... a click on menu).
+
+```
+<a data-injector="click, #myTarget, myincludefilename.html">MENU VOICE</a>
+```
+
+
 
 ░░░ mods() | **dom modificator**
+
 
 ░░░ talk() | **ajax, the talk method**
