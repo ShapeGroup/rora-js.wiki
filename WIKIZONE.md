@@ -122,8 +122,8 @@ In the framework, each result is stored in a specific object and processed / rec
 The main objects are:
 <table width="100%">
 <tr>
-  <td>**doc** &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; </td>
-  <td>Abbr of window.document. &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; </td>
+  <td>**doc**</td>
+  <td>Abbr of window.document.</td>
 <tr>
 <tr>
   <td>**finder**</td>
