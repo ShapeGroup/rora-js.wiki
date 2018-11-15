@@ -165,57 +165,49 @@ With this last example, in addition to having seen how a function of a method is
 
 ### ░░░ Rora js Methods
 
-<table width="100%">
-<tr>
-<td>find()</td>
-<td>
-<b>find and storize target</b>
+&nbsp;
+
+🢖 find() // <b>find and storize target</b>
 
 find is a main method to aggregate every target to work with.
 Returns node (the list for a single html node) and collection (the list of multiple objects). The whole framework needs this method to work objects and methods.
 
 ```
-doc.find("#X").do.do.do...
-
-or...
-var X = doc.find("#X");
+doc.find("#X");
 ```
 
-</td>
-<tr>
-<tr>
-<td>loop()</td>
-<td>
-<b>cycle the elements</b>
+&nbsp;
+
+🢖 loop() // <b>cycle the elements</b>
 
 it is a main method that cycles objects and its contents. in a nutshell ... a cycle for.
 loop is expandable to sub-function.
 
 ```
 var X = doc.find(".X");
-doc.loop(X, (node,collection) =>{ now you can work node and collection });
+doc.loop(X, (node,collection) =>{
+   now you can work node and collection
+});
 ```
 
-</td>
-</tr>
+[open exemple](exemple under costruction)
 
-<tr>
-<td> on() </td>
-<td>
-<b>events and action selector</b>
+&nbsp;
+
+🢖 on() // <b>events and action selector</b>
 
 It's a simple method to select an activator event and its consequence.
 
 the syntax is similar to the following:
 
 ```
-var X = doc.find(".X");
-doc.on(X,"click", (node,collection) =>{
+var link = doc.find("a");
+doc.on(link , "click" , (node,collection) =>{
     now you can work node and collection
 });
 ```
 
-on() has many variables... including:
+"on" has many variables... including:
 
 * [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event;
 * [on doubleclick](exempleundercostruction) : a double click event;
@@ -229,18 +221,16 @@ on() has many variables... including:
 * [on mouse-exit](exempleundercostruction) : on pointer exit from finder elements;
 * [on mouse-move](exempleundercostruction) : on pointer move into finder elements;
 
-[on scroll](exempleundercostruction)
-[on swipe](exempleundercostruction)
-[on drag](exempleundercostruction)
-[on drag-left](exempleundercostruction)
-[on drag-right](exempleundercostruction)
-[on drag-up](exempleundercostruction)
-[on drag-down](exempleundercostruction)
-[on stop-drag](exempleundercostruction)
-</td>
+* [on scroll](exempleundercostruction) : on scroll event -> 
 
-</tr>
-</table>
+* [on swipe](exempleundercostruction)
+
+* [on drag](exempleundercostruction)
+* [on drag-left](exempleundercostruction)
+* [on drag-right](exempleundercostruction)
+* [on drag-up](exempleundercostruction)
+* [on drag-down](exempleundercostruction)
+* [on stop-drag](exempleundercostruction)
 
 
 
