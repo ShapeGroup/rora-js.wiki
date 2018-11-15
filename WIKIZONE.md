@@ -178,22 +178,6 @@ doc.find("#X");
 
 &nbsp;
 
-🢖 loop() // <b>cycle the elements</b>
-
-it is a main method that cycles objects and its contents. In a nutshell ... a _for cycle_.<br />
-loop is expandable to sub-function.
-
-```
-var X = doc.find(".X");
-doc.loop(X, (node,collection) =>{
-   now you can work node and collection
-});
-```
-
-[✱ open exemple](https://github.com/)
-
-&nbsp;
-
 🢖 mods() // <b>dom modificator</b>
 
 rora does not have a function for every get, set or modifier of Dom elements. We preferred a single call, as if we had a "modifier panel" and we could select the "mods" we needed.
@@ -207,30 +191,45 @@ doc.find(".mytarget").mods("new-css" , "color: blue"));
 So... Just call mods the modifier you want to get the value (or replace it, or create it) of the targeted element.<br/>
 in this version of the framework there are:
 
-> [✱](https://github.com/) get-css : get css values
-> [✱](https://github.com/) set-css : replace or create css values //under costruction
-> [✱](https://github.com/) new-css : create or rewrite a new style attribute
+> [✱](https://github.com/) "get-css" : get css values<br />
+> [✱](https://github.com/) "set-css" : replace or create css values //under costruction<br />
+> [✱](https://github.com/) "new-css" : create or rewrite a new style attribute<br />
 
-> [✱](https://github.com/) get-attribute : get attribute of element
-> [✱](https://github.com/) set-attribute : set/rewrite attribute of element
-> [✱](https://github.com/) del-attribute : delete attribute of element
+> [✱](https://github.com/) "get-attribute" : get attribute of element<br />
+> [✱](https://github.com/) "set-attribute" : set/rewrite attribute of element<br />
+> [✱](https://github.com/) "del-attribute" : delete attribute of element<br />
 
-> [✱](https://github.com/) add-class : add a class
-> [✱](https://github.com/) del-class : remove a class
-> [✱](https://github.com/) replace-class : replace a class
-> [✱](https://github.com/) toggle-class : toggle a class
+> [✱](https://github.com/) "add-class" : add a class<br />
+> [✱](https://github.com/) "del-class" : remove a class<br />
+> [✱](https://github.com/) "replace-class" : replace a class<br />
+> [✱](https://github.com/) "toggle-class" : toggle a class<br />
 
-> [✱](https://github.com/) wrap  : wrap element into a container ( a pre-code ) //under costruction
-> [✱](https://github.com/) unwrap  : unwrap target container
+> [✱](https://github.com/) "wrap"  : wrap element into a container ( a pre-code ) //under costruction<br />
+> [✱](https://github.com/) "unwrap"  : unwrap target container<br />
 
-> [✱](https://github.com/) write : write/override code whit textContent
+> [✱](https://github.com/) "write" : write/override code whit textContent<br />
 
-> [✱](https://github.com/) code-override : write/override code
-> [✱](https://github.com/) code-prepend : write code after opening target
-> [✱](https://github.com/) code-append : write code before closing target
-> [✱](https://github.com/) code-beforeElement : write before element target
-> [✱](https://github.com/) code-afterElemen : write after element targett
+> [✱](https://github.com/) "code-override" : write/override code<br />
+> [✱](https://github.com/) "code-prepend" : write code after opening target<br />
+> [✱](https://github.com/) "code-append" : write code before closing target<br />
+> [✱](https://github.com/) "code-beforeElement" : write before element target<br />
+> [✱](https://github.com/) "code-afterElemen" : write after element targett<br />
 
+&nbsp;
+
+🢖 loop() // <b>cycle the elements</b>
+
+it is a main method that cycles objects and its contents. In a nutshell ... a _for cycle_.<br />
+loop is expandable to sub-function.
+
+```
+var X = doc.find(".X");
+doc.loop(X, (node,collection) =>{
+   now you can work node and collection
+});
+```
+
+[✱ open exemple](https://github.com/)
 
 &nbsp;
 
