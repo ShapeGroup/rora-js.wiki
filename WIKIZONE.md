@@ -192,19 +192,39 @@ it is a main method that cycles objects and its contents. in a nutshell ... a cy
 loop is expandable to sub-function.
 
 ```
-var X = doc.find("#X");
-doc.loop(X, (node,collection) =>{ ....... });
+var X = doc.find(".X");
+doc.loop(X, (node,collection) =>{ now you can work node and collection });
 ```
 
 </td>
 </tr>
-</table>
 
-░░░ loop() | **loop storized target**
+<tr>
+<td>on()</td>
+<td>
+<b>events and action selector</b>
 
-░░░ on() | **events and action selector**
+It's a simple method to select an activator event and its consequence.
+
+the syntax is similar to the following:
+
+```
+
+doc.find(".X").on("click", (node,collection) =>{ now you can work node and collection });
+
+```
+
+on() has many variables... including:
 
 [on click action](https://jsfiddle.net/ShapeGroup/dt4r5afv/)
+
+
+</td>
+
+</tr>
+</table>
+
+
 
 ░░░ actor() | **call actor funciton**
 
