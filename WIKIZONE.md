@@ -254,9 +254,7 @@ Although it is highly discouraged to use ajax techniques to include content on a
 
 Both include and inject have two types of syntax ... the normal one and the automated one (automa).
 
-&nbsp;
-
-via custom script syntax:
+By custom script syntax:
 
 ```
 var myIncludeTarget = doc.find("#incudehere");
@@ -273,8 +271,7 @@ If _include_  work in auto on specific div before load contents, injection is fu
 ```
 <a data-injector="click, #myTarget, myincludefilename.html">MENU VOICE</a>
 ```
-
-
+&nbsp;
 
 ░░░ mods() | **dom modificator**
 
