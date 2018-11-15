@@ -82,7 +82,7 @@ We could directly use the events in pure js but rora offers different starters:
 </script>
 ```
 
-A simple "Hello world!" Demo page with starters: [LINK > Hello world!](https://jsfiddle.net/ShapeGroup/6rjyeuk1/) &nbsp;&nbsp;_{use ctrl/cmd+click}_
+A simple "Hello world!" Demo page with starters: [✱ Hello world!](https://jsfiddle.net/ShapeGroup/6rjyeuk1/) &nbsp;&nbsp;&nbsp;&nbsp;_{use ctrl/cmd+click}_
 
 &nbsp;
 
@@ -190,7 +190,7 @@ doc.loop(X, (node,collection) =>{
 });
 ```
 
-[open exemple](exemple under costruction)
+[✱ open exemple](https://github.com/)
 
 &nbsp;
 
@@ -209,31 +209,28 @@ doc.on(link , "click" , (node,collection) =>{
 
 "on" has many variables... including:
 
-> [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event<br/>
-> [on doubleclick](https://exempleundercostruction.com) : a double click event<br />
-> [on middleclick](https://github.com/) : middle click event<br />
-> [on rightclick](https://github.com/) : context menu event<br />
-> [on short-tap](https://github.com/) : a timed for click event<br />
-> [on long-tap](https://github.com/) : a timed for click event<br />
-> [on mouse-enter](https://github.com/) : on pointer enter in finder elements<br />
-> [on mouse-exit](https://github.com/) : on pointer exit from finder elements<br />
-> [on mouse-move](https://github.com/) : on pointer move into finder elements<br />
+> [✱](https://jsfiddle.net/ShapeGroup/dt4r5afv/) "click": simple click event<br/>
+> [✱](https://exempleundercostruction.com) "doubleclick" : a double click event<br />
+> [✱](https://github.com/) "middleclick": middle click event<br />
+> [✱](https://github.com/) "rightclick" : context menu event<br />
+> [✱](https://github.com/) "short-tap" : a timed for click event<br />
+> [✱](https://github.com/) "long-tap" : a timed for click event<br />
+> [✱](https://github.com/) "mouse-enter" : on pointer enter in finder elements<br />
+> [✱](https://github.com/) "mouse-exit" : on pointer exit from finder elements<br />
+> [✱](https://github.com/) "mouse-move" : on pointer move into finder elements<br />
 > _all return node, collection, clicker (the clicked element)_<br />
 
-> [on scroll](https://github.com/) : on scroll event<br />
-> _return : node, collection, clicker<br />
-> _return : ViewportDistance.top|left|right|bottom_<br />
-> _return : node, collection, ElementDistance.top|left|right|bottom_<br />
+> [✱](https://github.com/) "scroll" : on scroll event<br />
+> _return : node, collection, clicker, ViewportDistance.top&nbsp;left&nbsp;right&nbsp;bottom,&nbsp; ElementDistance.top&nbsp;left&nbsp;right&nbsp;bottom_<br />
 
-> [on swipe](https://github.com/)<br />
-> _return : node, collection, clicker, swipedirection<br />
+> [✱](https://github.com/) "swipe" : swipe action on target<br />
+> _return : node, collection, clicker, swipedirection_<br />
 
-> [on drag](https://github.com/)<br />
-> [on drag-left](https://github.com/)<br />
-> [on drag-right](https://github.com/)<br />
-> [on drag-up](https://github.com/)<br />
-> [on drag-down](https://github.com/)<br />
-> [on stop-drag](https://github.com/)<br />
+> [✱](https://github.com/) "drag" : on drag for any direction <br />
+> _return : node, collection, clicker, drag.axis.x&nbsp;y_<br 
+
+> [✱](https://github.com/) "drag-left right up bottom": dynamic drag of scene objects<br />
+> _return : node, collection, clicker, drag.direction.left&nbsp;right&nbsp;top&nbsp;bottom_<br />
 
 
 
