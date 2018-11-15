@@ -42,7 +42,49 @@ call by rawcdn
 `https://rawcdn.githack.com/ShapeGroup/rora-js/87a497f5ce49a95f2f0afc806e3fd4b23036062b/rora.min.js`
 
 
+&nbsp;
+
 ░░░ **Script starter...**
+
+the framework must be placed at the top of the page. Mainly on the `<head>` tag. Once you read the Dom it will start in all its functions.
+Once this is done, you can create your own scripts. follow the example:
+
+```
+<head>
+  <script src="rora.min.js"></script>`
+</head>
+<body>
+   ...
+</body>
+<script>
+ my custom scripting
+</script>
+
+```
+
+to start a custom script it will be necessary, of course, to understand at which point of the upload is its own interface.
+We could directly use the events in pure js but rora offers different starters:
+
+* onDomTreeReading   -> the code of page is under reading and updating
+* onDomTreeReaded    -> the code of page is ready
+* onContentIsLoaded  -> the content of page is loaded
+* onWindowUnload     -> the page exit or start (_experimental - not recommended_)
+
+
+```
+</body>
+<script>
+
+  onContentIsLoaded(() => {
+    my custom script
+  });
+
+</script>
+```
+
+A simple "Hello world!" Demo page with starters: [JsFiddle - Exemple](https://jsfiddle.net/ShapeGroup/6rjyeuk1/){:target="_blank"}
+
+&nbsp;
 
 ░░░ **syntax and logic**
 
