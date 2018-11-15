@@ -183,6 +183,21 @@ var X = doc.find("#X");
 
 </td>
 <tr>
+<tr>
+<td>loop()</td>
+<td>
+<b>cycle the elements</b>
+
+it is a main method that cycles objects and its contents. in a nutshell ... a cycle for.
+loop is expandable to sub-function.
+
+```
+var X = doc.find("#X");
+doc.loop(X, (node,collection) =>{ ....... });
+```
+
+</td>
+</tr>
 </table>
 
 ░░░ loop() | **loop storized target**
