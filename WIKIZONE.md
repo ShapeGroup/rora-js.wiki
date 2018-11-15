@@ -209,22 +209,24 @@ doc.on(link , "click" , (node,collection) =>{
 
 "on" has many variables... including:
 
-> [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event - _(return the clicked element "clicker" )_<br />
+> [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event<br/>
 > [on doubleclick](https://exempleundercostruction.com) : a double click event<br />
 > [on middleclick](https://github.com/) : middle click event<br />
 > [on rightclick](https://github.com/) : context menu event<br />
-
 > [on short-tap](https://github.com/) : a timed for click event<br />
 > [on long-tap](https://github.com/) : a timed for click event<br />
-
 > [on mouse-enter](https://github.com/) : on pointer enter in finder elements<br />
 > [on mouse-exit](https://github.com/) : on pointer exit from finder elements<br />
 > [on mouse-move](https://github.com/) : on pointer move into finder elements<br />
+> _all return node, collection, clicker (the clicked element)_<br />
 
 > [on scroll](https://github.com/) : on scroll event<br />
-> Return  ViewportDistance.top||left||right||bottom and ElementDistance.top||left||right||bottom
+> _return : node, collection, clicker<br />
+> _return : ViewportDistance.top|left|right|bottom_<br />
+> _return : node, collection, ElementDistance.top|left|right|bottom_<br />
 
 > [on swipe](https://github.com/)<br />
+> _return : node, collection, clicker, swipedirection<br />
 
 > [on drag](https://github.com/)<br />
 > [on drag-left](https://github.com/)<br />
