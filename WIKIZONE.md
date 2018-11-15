@@ -180,7 +180,7 @@ doc.find("#X");
 
 🢖 loop() // <b>cycle the elements</b>
 
-it is a main method that cycles objects and its contents. in a nutshell ... a cycle for.
+it is a main method that cycles objects and its contents. In a nutshell ... a _for cycle_.<br />
 loop is expandable to sub-function.
 
 ```
@@ -196,14 +196,13 @@ doc.loop(X, (node,collection) =>{
 
 🢖 on() // <b>events and action selector</b>
 
-It's a simple method to select an activator event and its consequence.
-
-the syntax is similar to the following:
+It's a simple method to select an activator event and its consequence. "on" is expandable to sub-function.<br />
+The syntax is similar to the following:
 
 ```
 var link = doc.find("a");
 doc.on(link , "click" , (node,collection) =>{
-    now you can work node and collection
+    now you can work node and collection after the action
 });
 ```
 
@@ -233,10 +232,22 @@ doc.on(link , "click" , (node,collection) =>{
 > _return : node, collection, clicker, drag.direction.left&nbsp;right&nbsp;top&nbsp;bottom_<br />
 
 
-
 ░░░ actor() | **call actor funciton**
 
+actor is a simple method for making a call. In practice it invokes an external function by its name to which you can pass the values you want. It have a very simple sintax:
+
+```
+doc.find(".test_X").actor(MyActorTest);
+function MyActorTest(){
+    alert("I'am function actor!");
+};
+```
+
+[✱ open demo](https://github.com/)
+
+
 ░░░ include() | **include / injection via js**
+
 
 ░░░ mods() | **dom modificator**
 
