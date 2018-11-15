@@ -191,7 +191,7 @@ rora does not have a function for every get, set or modifier of Dom elements. We
 Using the mods method is very simple:
 
 ```
-doc.find(".mytarget").mods("new-css" , "color: blue"));
+doc.find(".mytarget").mods("new-css" , "color: blue");
 ```
 
 So... Just call mods the modifier you want to get the value (or replace it, or create it) of the targeted element.<br/>
