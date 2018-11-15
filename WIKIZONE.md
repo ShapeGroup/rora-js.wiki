@@ -194,6 +194,46 @@ doc.loop(X, (node,collection) =>{
 
 &nbsp;
 
+🢖 mods() // <b>dom modificator</b>
+
+rora does not have a function for every get, set or modifier of Dom elements. We preferred a single call, as if we had a "modifier panel" and we could select the "mods" we needed.
+
+Using the mods method is very simple:
+
+```
+doc.find(".mytarget").mods("new-css" , "color: blue"));
+```
+
+So... Just call mods the modifier you want to get the value (or replace it, or create it) of the targeted element.<br/>
+in this version of the framework there are:
+
+> [✱](https://github.com/) get-css : get css values
+> [✱](https://github.com/) set-css : replace or create css values //under costruction
+> [✱](https://github.com/) new-css : create or rewrite a new style attribute
+
+> [✱](https://github.com/) get-attribute : get attribute of element
+> [✱](https://github.com/) set-attribute : set/rewrite attribute of element
+> [✱](https://github.com/) del-attribute : delete attribute of element
+
+> [✱](https://github.com/) add-class : add a class
+> [✱](https://github.com/) del-class : remove a class
+> [✱](https://github.com/) replace-class : replace a class
+> [✱](https://github.com/) toggle-class : toggle a class
+
+> [✱](https://github.com/) wrap  : wrap element into a container ( a pre-code ) //under costruction
+> [✱](https://github.com/) unwrap  : unwrap target container
+
+> [✱](https://github.com/) write : write/override code whit textContent
+
+> [✱](https://github.com/) code-override : write/override code
+> [✱](https://github.com/) code-prepend : write code after opening target
+> [✱](https://github.com/) code-append : write code before closing target
+> [✱](https://github.com/) code-beforeElement : write before element target
+> [✱](https://github.com/) code-afterElemen : write after element targett
+
+
+&nbsp;
+
 🢖 on() // <b>events and action selector</b>
 
 It's a simple method to select an activator event and its consequence. "on" is expandable to sub-function.<br />
@@ -231,6 +271,7 @@ doc.on(link , "click" , (node,collection) =>{
 > [✱](https://github.com/) "drag-left right up bottom": dynamic drag of scene objects<br />
 > _return : node, collection, clicker, drag.direction.left&nbsp;right&nbsp;top&nbsp;bottom_<br />
 
+&nbsp;
 
 ░░░ actor() | **call actor function**
 
@@ -245,6 +286,7 @@ function MyActorTest(){
 
 [✱ open demo](https://github.com/)
 
+&nbsp;
 
 ░░░ include() | **include / injection via js**
 
@@ -271,9 +313,7 @@ If _include_  work in auto on specific div before load contents, injection is fu
 ```
 <a data-injector="click, #myTarget, myincludefilename.html">MENU VOICE</a>
 ```
+
 &nbsp;
-
-░░░ mods() | **dom modificator**
-
 
 ░░░ talk() | **ajax, the talk method**
