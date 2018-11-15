@@ -82,7 +82,7 @@ We could directly use the events in pure js but rora offers different starters:
 </script>
 ```
 
-A simple "Hello world!" Demo page with starters: <a href="https://jsfiddle.net/ShapeGroup/6rjyeuk1/" target="_blank">JsFiddle - Exemple </a>
+A simple "Hello world!" Demo page with starters: [JsFiddle - Exemple](https://jsfiddle.net/ShapeGroup/6rjyeuk1/) {_use ctrl/cmd+click_}
 &nbsp;
 
 ░░░ **syntax and logic**
