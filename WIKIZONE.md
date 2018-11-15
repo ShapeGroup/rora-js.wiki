@@ -159,11 +159,31 @@ With this last example, in addition to having seen how a function of a method is
 
 &nbsp;
 
+***
 
+&nbsp;
 
-░░░ **Methods**
+### ░░░ Rora js Methods
 
-░░░ find() | **find and storize target**
+<table width="100%">
+<tr>
+<td>find()</td>
+<td>
+<b>find and storize target</b>
+
+find is a main method to aggregate every target to work with.
+Returns node (the list for a single html node) and collection (the list of multiple objects). The whole framework needs this method to work objects and methods.
+
+```
+doc.find("#X").do.do.do...
+
+or...
+var X = doc.find("#X");
+```
+
+</td>
+<tr>
+</table>
 
 ░░░ loop() | **loop storized target**
 
