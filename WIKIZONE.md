@@ -88,6 +88,77 @@ A simple "Hello world!" Demo page with starters: [LINK > Hello world!](https://j
 
 ░░░ **syntax and logic**
 
+Rora js differs from other frameworks both for some technical and practical peculiarities. For example, Rora has more than one approach to creating a script.
+
+Query Linear:
+
+```
+doc.find("anytarget").methods(do).methods(do).methods(do);
+```
+
+Waterfall style:
+
+```
+var myTarget = doc.find("anytarget");
+doc.methods1(myTarget, do);
+doc.methods2(myTarget, do);
+```
+
+Fusion style:
+
+```
+var myTarget = doc.find("anytarget");
+doc.methods1(myTarget, do);
+doc.methods2(myTarget, do).methods2(do).methods3(do);
+```
+
+You will have noticed that the processes all start from the "doc" abbr, It's the main of system and without you can not start anything.
+In any case the same thing always happens:
+
+_search for a target_ 🡺 _turn the target into an array of elements_ 🡺 _keep these elements in a javascript object_ 🡺 _pass the object to the methods_.
+
+In the framework, each result is stored in a specific object and processed / recalled through its properties.
+
+The main objects are:
+<table width="100%">
+<tr>
+  <td>**doc** &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; </td>
+  <td>Abbr of window.document. &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; </td>
+<tr>
+<tr>
+  <td>**finder**</td>
+  <td>keeps every target of find() method.</td>
+<tr>
+<tr>
+  <td>**node** & **collection**</td>
+  <td>keeps every finder array for a one or multiple dom node</td>
+<tr>
+<tr>
+  <td>**answer**</td>
+  <td>the answer container for ajax calls</td>
+<tr>
+</table>
+
+Of every object it is possible to have the properties in every moment.
+One of the most comfortable things to remember is that, node and collection, return their own dom object:
+
+```
+var X = doc.find("#X");
+doc.method(X,(node)=>{
+
+   node.method();
+
+   or in pure javascript
+
+   node.html.jscoding....
+
+});
+```
+
+With this last example, in addition to having seen how a function of a method is started, we have seen how it is possible to work on each object.
+
+&nbsp;
+
 
 
 ░░░ **Methods**
