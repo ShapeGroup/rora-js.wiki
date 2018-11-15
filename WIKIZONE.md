@@ -42,7 +42,7 @@ Local file install:<br />
 [⍌ ShapeGroup - rora js min pack](https://github.com/ShapeGroup/rora-js/blob/master/rora-packs/rora-js.min.zip?raw=true)
 
 Called via rawcdn:<br />
-[⍫ rawcdn](https://github.com/ShapeGroup/rora-js/tree/master/rora-deploy) <br />`https://rawcdn.githack.com/ShapeGroup/rora-js/56d56f4422b1f4e80963b97e5193066009749a40/rora-deploy/rora.min.js`
+[⍫ rawcdn](https://github.com/ShapeGroup/rora-js/tree/master/rora-deploy) <br />`https://rawcdn.githack.com/ShapeGroup/rora-js/0faa8f1d822682e4e8b89e6188a71ce56736d387/rora-deploy/rora.min.js`
 
 NPM Package:<br />
 [⍢ under costruction ](try later...)
