@@ -259,9 +259,9 @@ doc.on(link , "click" , (node,collection) =>{
 > [✱](https://jsfiddle.net/ShapeGroup/vxqwpsj4/) "auxclick" : context menu event<br />
 > [✱](https://jsfiddle.net/ShapeGroup/e2ka9s4x/) "short-tap" : a timed for click event<br />
 > [✱](https://jsfiddle.net/ShapeGroup/e2ka9s4x/) "long-tap" : a timed for click event<br />
-> [✱](https://github.com/) "mouse-enter" : on pointer enter in finder elements<br />
-> [✱](https://github.com/) "mouse-exit" : on pointer exit from finder elements<br />
-> [✱](https://github.com/) "mouse-move" : on pointer move into finder elements<br />
+> [✱](https://jsfiddle.net/ShapeGroup/o2ts34yj/) "mouse-enter" : on pointer enter in finder elements<br />
+> [✱]https://jsfiddle.net/ShapeGroup/o2ts34yj/) "mouse-exit" : on pointer exit from finder elements<br />
+> [✱](https://jsfiddle.net/ShapeGroup/o2ts34yj/) "mouse-move" : on pointer move into finder elements<br />
 > _all return node, collection, clicker (the clicked element)_<br />
 
 > [✱](https://github.com/) "scroll" : on scroll event<br />
