@@ -254,7 +254,7 @@ doc.on(link , "click" , (node,collection) =>{
 "on" has many variables... including:
 
 > [✱](https://jsfiddle.net/ShapeGroup/dt4r5afv/) "click": simple click event<br/>
-> [✱](https://exempleundercostruction.com) "doubleclick" : a double click event<br />
+> [✱](https://jsfiddle.net/ShapeGroup/fy0naocs/) "doubleclick" : a double click event<br />
 > [✱](https://github.com/) "middleclick": middle click event<br />
 > [✱](https://github.com/) "rightclick" : context menu event<br />
 > [✱](https://github.com/) "short-tap" : a timed for click event<br />
