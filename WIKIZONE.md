@@ -38,8 +38,14 @@ Testing ::: Web browser | Cordova app | Other under testing...
 
 ░░░ **Installation**
 
-call by rawcdn
-`https://rawcdn.githack.com/ShapeGroup/rora-js/87a497f5ce49a95f2f0afc806e3fd4b23036062b/rora.min.js`
+Local file install:<br />
+[⍌ ShapeGroup - rora js min pack](https://github.com//ShapeGroup/rora-js/blob/master/rora-js.min.zip?raw=true)
+
+Called via rawcdn:<br />
+[⍫ rawcdn](https://rawcdn.githack.com/ShapeGroup/rora-js/87a497f5ce49a95f2f0afc806e3fd4b23036062b/rora.min.js) `https://rawcdn.githack.com/ShapeGroup/rora-js/87a497f5ce49a95f2f0afc806e3fd4b23036062b/rora.min.js`
+
+NPM Package:<br />
+[⍢ under costruction ](try later...)
 
 
 &nbsp;
@@ -82,7 +88,7 @@ We could directly use the events in pure js but rora offers different starters:
 </script>
 ```
 
-A simple "Hello world!" Demo page with starters: [✱ Hello world!](https://jsfiddle.net/ShapeGroup/6rjyeuk1/) &nbsp;&nbsp;&nbsp;&nbsp;_{use ctrl/cmd+click}_
+A simple "Hello world!" Demo page with starters: [✱ Hello world!](https://jsfiddle.net/ShapeGroup/6rjyeuk1/) &nbsp;&nbsp;&nbsp;&nbsp;_{use ctrl/⌘+click}_
 
 &nbsp;
 
@@ -368,3 +374,7 @@ doc.talk(
 ```
 
 for now this is everything.
+
+&nbsp;
+
+***
