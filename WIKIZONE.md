@@ -200,7 +200,7 @@ doc.loop(X, (node,collection) =>{ now you can work node and collection });
 </tr>
 
 <tr>
-<td>on()</td>
+<td> on() </td>
 <td>
 <b>events and action selector</b>
 
@@ -209,16 +209,34 @@ It's a simple method to select an activator event and its consequence.
 the syntax is similar to the following:
 
 ```
-
-doc.find(".X").on("click", (node,collection) =>{ now you can work node and collection });
-
+var X = doc.find(".X");
+doc.on(X,"click", (node,collection) =>{
+    now you can work node and collection
+});
 ```
 
 on() has many variables... including:
 
-[on click action](https://jsfiddle.net/ShapeGroup/dt4r5afv/)
+* [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event;
+* [on doubleclick](exempleundercostruction) : a double click event;
+* [on middleclick](exempleundercostruction) : middle click event;
+* [on rightclick](exempleundercostruction) : context menu event;
 
+* [on short-tap](exempleundercostruction) : a timer for click event;
+* [on long-tap](exempleundercostruction) : a timer for click event; 
 
+* [on mouse-enter](exempleundercostruction) : on pointer enter in finder elements;
+* [on mouse-exit](exempleundercostruction) : on pointer exit from finder elements;
+* [on mouse-move](exempleundercostruction) : on pointer move into finder elements;
+
+[on scroll](exempleundercostruction)
+[on swipe](exempleundercostruction)
+[on drag](exempleundercostruction)
+[on drag-left](exempleundercostruction)
+[on drag-right](exempleundercostruction)
+[on drag-up](exempleundercostruction)
+[on drag-down](exempleundercostruction)
+[on stop-drag](exempleundercostruction)
 </td>
 
 </tr>
