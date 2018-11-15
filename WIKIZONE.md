@@ -209,28 +209,29 @@ doc.on(link , "click" , (node,collection) =>{
 
 "on" has many variables... including:
 
-* [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event;
-* [on doubleclick](exempleundercostruction) : a double click event;
-* [on middleclick](exempleundercostruction) : middle click event;
-* [on rightclick](exempleundercostruction) : context menu event;
+> [on click](https://jsfiddle.net/ShapeGroup/dt4r5afv/): simple click event - _(return the clicked element "clicker" )_<br />
+> [on doubleclick](https://exempleundercostruction.com) : a double click event<br />
+> [on middleclick](https://github.com/) : middle click event<br />
+> [on rightclick](https://github.com/) : context menu event<br />
 
-* [on short-tap](exempleundercostruction) : a timer for click event;
-* [on long-tap](exempleundercostruction) : a timer for click event; 
+> [on short-tap](https://github.com/) : a timed for click event<br />
+> [on long-tap](https://github.com/) : a timed for click event<br />
 
-* [on mouse-enter](exempleundercostruction) : on pointer enter in finder elements;
-* [on mouse-exit](exempleundercostruction) : on pointer exit from finder elements;
-* [on mouse-move](exempleundercostruction) : on pointer move into finder elements;
+> [on mouse-enter](https://github.com/) : on pointer enter in finder elements<br />
+> [on mouse-exit](https://github.com/) : on pointer exit from finder elements<br />
+> [on mouse-move](https://github.com/) : on pointer move into finder elements<br />
 
-* [on scroll](exempleundercostruction) : on scroll event -> 
+> [on scroll](https://github.com/) : on scroll event<br />
+> Return  ViewportDistance.top||left||right||bottom and ElementDistance.top||left||right||bottom
 
-* [on swipe](exempleundercostruction)
+> [on swipe](https://github.com/)<br />
 
-* [on drag](exempleundercostruction)
-* [on drag-left](exempleundercostruction)
-* [on drag-right](exempleundercostruction)
-* [on drag-up](exempleundercostruction)
-* [on drag-down](exempleundercostruction)
-* [on stop-drag](exempleundercostruction)
+> [on drag](https://github.com/)<br />
+> [on drag-left](https://github.com/)<br />
+> [on drag-right](https://github.com/)<br />
+> [on drag-up](https://github.com/)<br />
+> [on drag-down](https://github.com/)<br />
+> [on stop-drag](https://github.com/)<br />
 
 
 
