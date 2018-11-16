@@ -339,6 +339,8 @@ If _include_  work in auto on specific div before load contents, injection is fu
 <a data-injector="click, #myTarget, myincludefilename.html">MENU VOICE</a>
 ```
 
+[✱ javascript demo : include work only on local html file, this is a demo of usable code](https://jsfiddle.net/ShapeGroup/sc4kx58f/4/)
+
 &nbsp;
 
 ░░░ talk() | **ajax, the talk method**
