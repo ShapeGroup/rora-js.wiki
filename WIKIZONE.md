@@ -140,7 +140,7 @@ The main objects are:
   <td>keeps every finder array for a one or multiple dom node</td>
 <tr>
 <tr>
-  <td>**answer**</td>
+  <td>**response**</td>
   <td>the answer container for ajax calls</td>
 <tr>
 </table>
