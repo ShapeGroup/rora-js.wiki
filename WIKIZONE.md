@@ -395,6 +395,8 @@ doc.talk(
 );
 ```
 
+[✱ auto and "on click" demo](https://jsfiddle.net/ShapeGroup/kxeacLmv/)
+
 for now this is everything.
 
 &nbsp;
