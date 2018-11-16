@@ -105,7 +105,7 @@ doc.find("anytarget").methods(do).methods(do).methods(do);
 Query unLinear:
 
 ```
-doc.find("anytarget");
+doc.find("anytarget")
 .methods(()=>{ ... })
 .methods(()=>{ ... })
 .methods(()=>{ ... });
