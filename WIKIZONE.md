@@ -270,7 +270,8 @@ doc.on(link , "click" , (node,collection) =>{
 > [✱](https://jsfiddle.net/ShapeGroup/okehduyL/) "swipe" : swipe action on target<br />
 > _return : node, collection, clicker, swipedirection_<br />
 
-> [✱](https://github.com/) "drag" : on drag for any direction <br />
+> [✱](https://jsfiddle.net/ShapeGroup/qd1wjhpo/) "drag-on" : on drag for any direction <br />
+> _Alert: under modding!
 > _return : node, collection, clicker, drag.axis.x&nbsp;y_<br 
 
 > [✱](https://github.com/) "drag-left right up bottom": dynamic drag of scene objects<br />
