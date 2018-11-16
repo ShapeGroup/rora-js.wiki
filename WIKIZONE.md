@@ -178,8 +178,19 @@ With this last example, in addition to having seen how a function of a method is
 find is a main method to aggregate every target to work with.
 Returns node (the list for a single html node) and collection (the list of multiple objects). The whole framework needs this method to work objects and methods.
 
+some examples:
+
 ```
-doc.find("#X");
+doc.find("#target)");
+doc.find(".anytarget)");
+doc.find("#target > .anytarget)");
+
+doc.find(".anytarget:first-child)");
+doc.find(".anytarget:last-child)");
+doc.find(".anytarget:nth-child(N))");
+
+var myTarget = doc.find("anyClassIdEtc)");
+
 ```
 
 &nbsp;
