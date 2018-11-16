@@ -271,10 +271,9 @@ doc.on(link , "click" , (node,collection) =>{
 > _return : node, collection, clicker, swipedirection_<br />
 
 > [✱](https://jsfiddle.net/ShapeGroup/qd1wjhpo/) "drag-on" : on drag for any direction <br />
-> _Alert: under modding!
 > _return : node, collection, clicker, drag.axis.x&nbsp;y_<br 
 
-> [✱](https://github.com/) "drag-left right up bottom": dynamic drag of scene objects<br />
+> [✱](https://jsfiddle.net/ShapeGroup/Lh6vyaxq/) "drag-left right up bottom": dynamic drag of scene objects<br />
 > _return : node, collection, clicker, drag.direction.left&nbsp;right&nbsp;top&nbsp;bottom_<br />
 
 &nbsp;
@@ -290,7 +289,7 @@ function MyActorTest(){
 };
 ```
 
-[✱ open demo](https://github.com/)
+[✱ open demo](https://jsfiddle.net/ShapeGroup/eqk61xz8/)
 
 &nbsp;
 
@@ -333,7 +332,7 @@ doc.talk(
     "mode-server",  //or unlinear
     "output-text",  //or xml
     "url",          //the url for talk
-    (answer) =>{ 
+    (response) =>{ 
         .....
     }
 );
@@ -346,7 +345,7 @@ to be precise, we manage if:
 - if we require an xml or text answer
 - with which page we are talking about
 
-finally we have his "answer".
+finally we have his response.
 
 this answer can currently be managed in this way:
 
@@ -357,16 +356,16 @@ doc.talk(
     "output-text",
     "url",
 
-    (answer) =>{ 
-        if (answer.start) {
+    (response) =>{ 
+        if (response.start) {
              //request is started!
              .... 
         }
-        if (answer.data) {
+        if (response.data) {
              //data answer writed
              doc.find("#idtest").mods("write", answer.data);
         }
-        if (answer.success) {
+        if (response.success) {
              //alert("request is ended!");
              ....
         }
