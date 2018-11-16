@@ -235,7 +235,7 @@ doc.loop(X, (node,collection) =>{
 });
 ```
 
-[✱ open exemple](https://github.com/)
+[✱ open exemple](https://jsfiddle.net/ShapeGroup/qgk72pur/)
 
 &nbsp;
 
