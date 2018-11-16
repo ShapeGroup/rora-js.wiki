@@ -102,6 +102,15 @@ Query Linear:
 doc.find("anytarget").methods(do).methods(do).methods(do);
 ```
 
+Query unLinear:
+
+```
+doc.find("anytarget")
+.methods(target ()=>{ ... })
+.methods(target ()=>{ ... })
+.methods(target ()=>{ ... });
+```
+
 Waterfall style:
 
 ```
