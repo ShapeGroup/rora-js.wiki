@@ -204,7 +204,8 @@ var myTarget = doc.find("anyClassIdEtc)");
 
 &nbsp;
 
-🢖 mods() // <b>dom modificator</b>
+🢖 mods() // <b>dom modificator</b><br />
+<i>**ALERT: MODS IS UNDER COSTRUCTION AND WE ARE CHANGING IT**</i>
 
 rora does not have a function for every get, set or modifier of Dom elements. We preferred a single call, as if we had a "modifier panel" and we could select the "mods" we needed.
 
