@@ -39,10 +39,12 @@ Testing ::: Web browser | Cordova app | Other under testing...
 ░░░ **Installation**
 
 Local file install:<br />
-[⍌ ShapeGroup - rora js min pack](https://github.com/ShapeGroup/rora-js/blob/master/rora-packs/rora-js.min.zip?raw=true)
+[⍌ ShapeGroup - rora js min pack](https://github.com/ShapeGroup/rora-js/raw/master/rora-packs/rora-js.min.zip)<br />
+[⍌ ShapeGroup - rora js dev pack](https://github.com/ShapeGroup/rora-js/raw/master/rora-packs/rora-js.dev.zip)
 
 Called via rawcdn:<br />
-[⍫ rawcdn](https://rawcdn.githack.com/ShapeGroup/rora-js/a3c18762c0a0bf41c678026a1de5a10f990cfaf5/rora-deploy/rora.min.js`
+[⍫ rawcdn](https://github.com/ShapeGroup/rora-js/tree/master/rora-deploy)
+`https://rawcdn.githack.com/ShapeGroup/rora-js/5396e8f5e6723640ee8803039860189184909d89/rora-deploy/rora.min.js`
 
 NPM Package:<br />
 [⍢ under costruction ](try later...)
