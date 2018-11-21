@@ -22,13 +22,18 @@ Rora js is therefore a valid "alternative" (in every sense) to the classic you'v
 ## ░░░ Where are you?
 for conclude this little intro you are into the "reference", or a page where you can find all the entries in the user manual of this framework.
 
+## ░░░ What is the status of works?
+At present rora-js is in beta. We are building the system, so it is certainly possible to encounter malfunctions, bugs and limitations. Wait ... everything has its own solution.
+
+
 &nbsp;
 
 &nbsp;
 
 ---
-
-Testing ::: Web browser | Cordova app | Other under testing...
+Status ::: Undere costruction | Experimental | Beta<br />
+Testing ::: Web browser | Cordova app | Other under testing...<br />
+Release ::: /*rora-js v[β]0.33*/
 
 ---
 
